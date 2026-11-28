@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.ruff_cache/
+
+# Virtual environments
+.venv
+
+# Local datasets (keep data/clasification/external/ tracked for Avance 4 test images)
+data/*
+!data/clasification/
+data/clasification/*
+!data/clasification/external/
+
+assets/
+reports/
+tmp/
+Pauta_*.pdf
+scripts/
