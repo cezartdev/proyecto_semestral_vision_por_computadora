@@ -2,6 +2,10 @@
 name = "proyecto-semestral-vision-por-computadora"
 version = "0.1.0"
 description = "Pipeline de segmentación (YOLO26n-seg) y clasificación (ResNet50) de patologías foliares en manzana y uva"
+authors = [
+    { name = "Cesar Salazar" },
+    { name = "Joaquin Avila" },
+]
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = []

@@ -1,5 +1,7 @@
 # Clasificación de patologías foliares
 
+**Integrantes:** Cesar Salazar, Joaquin Avila
+
 Pipeline de visión por computadora en dos etapas para detectar, segmentar y clasificar hojas
 de manzana y uva en cuatro clases (`manzana_enferma`, `manzana_sana`, `uva_enferma`,
 `uva_sana`):
